@@ -7,13 +7,20 @@ format: html
 
 ### Current
 
-- Tierel Hood-Nellum
+::: picture-list
+[![*Tierel Hood-Nellum, BA*](people/img/test.jpg)](people/Tierel_Hood.html) *Tierel Hood-Nellum, BA*
+:::
 
-- Sara Swaneck, MA
+::: picture-list
+[![Sara Swaneck, MA](people/img/)](people/Tierel_Hood.html) *Sara Swaneck, MA*
+:::
 
-- Joia L. Wesley, MA
+::: picture-list
+[![Joia L. Wesley, MA](people/img/)](people/Tierel_Hood.html) *Joia L. Wesley, MA*
+:::
 
-### Former 
+
+### Former
 
 - Keara J. Kangas, PhD
 
