@@ -1,5 +1,6 @@
 ---
 pagetitle: "Home Page"
+image: img/lab_group.png
 ---
 
-In development
+in development :p
