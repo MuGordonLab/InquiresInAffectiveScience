@@ -3,5 +3,3 @@ pagetitle: "Home Page"
 ---
 
 ![](img/lab_group.png)
-
-

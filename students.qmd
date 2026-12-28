@@ -3,7 +3,9 @@ title: "Students"
 format: html
 ---
 
-### **Current and Former Graduate Students**
+## **Current and Former Graduate Students**
+
+### Current
 
 - Tierel Hood-Nellum
 
@@ -11,15 +13,31 @@ format: html
 
 - Joia L. Wesley, MA
 
+### Former 
+
 - Keara J. Kangas, PhD
 
 - Sydney C. Timmer, PhD
 
 - Samantha A. Chesney, PhD
 
-### **Undergraduate Students**
+## **Undergraduate Students and Lab Manager**
 
-What will this lab experience provide to undergraduate students?
+### Lab Manager
+
+- Shane Silverman
+
+### Undergraduates
+
+- Dayanara Sanchez
+
+- Emerson Wisemandle
+
+- Erin Utley
+
+- Rachel Cooper
+
+## What will this lab experience provide to undergraduate students?
 
 Learning to use physiological recording equipment
 
