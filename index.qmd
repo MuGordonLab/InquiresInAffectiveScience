@@ -1,6 +1,7 @@
 ---
 pagetitle: "Home Page"
-image: "img/lab_group.png"
 ---
 
-in development :p
+![](img/lab_group.png)
+
+
