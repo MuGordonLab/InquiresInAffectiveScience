@@ -24,3 +24,13 @@ Dr.Gordon will not be taking a new clinical psychology graduate student for matr
 
 ::: {#news}
 :::
+
+\
+\
+
+::: {style="text-align: center; margin-top: 40px;"}
+![](img/mu.jpg){width="150px"}
+
+contact info\
+address of lab
+:::
