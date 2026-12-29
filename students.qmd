@@ -5,15 +5,14 @@ format: html
 
 ## **Current and Former Graduate Students**
 
-### Current
+### Current 
 
 ::: {layout-ncol="3"}
 [![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) *Tierel Hood-Nellum, BA*
 
-[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Sara Swaneck, MA* 
+[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Sara Swaneck, MA*
 
 [![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Joia L. Wesley, MA*
-
 :::
 
 ### Former
@@ -39,17 +38,3 @@ format: html
 - Erin Utley
 
 - Rachel Cooper
-
-## What will this lab experience provide to undergraduate students?
-
-Learning to use physiological recording equipment
-
-Analyzing physiological data
-
-Testing participants in the lab
-
-Data entry using SPSS
-
-Assisting in research development and implementation
-
-Opportunity to present work at regional conference
