@@ -6,8 +6,6 @@ website:
   title: "Inquiries In Affective Sciences"
   navbar:
     left:
-      - href: index.qmd
-        text: Home
       - students.qmd
       - projects.qmd
       - about.qmd
