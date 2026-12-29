@@ -1,7 +1,26 @@
 ---
-pagetitle: "Home Page"
+title: "Welcome to the Inquires in Affective Sciences lab!"
+title-block-banner: "#9370DB"
+title-block-banner-color: black
+listing:
+  id: news
+  contents: news.yml
+  sort: "date desc"
+  type: grid
+  grid-columns: 3
 ---
 
 Emotions are critical for human survival. They are ingrained in our physiology, cognition, and action patterns. Our lab investigates how emotion and its regulation influence the ways individuals navigate their worlds. We not only study how a person’s emotional states affect them, but also how they affect other people – in adaptive and sometimes maladaptive ways.
 
 Dr.Gordon will not be taking a new clinical psychology graduate student for matriculation in fall of 2027.
+
+\
+\
+\
+\
+\
+
+# Latest News and Updates {style="text-align: center;"}
+
+::: {#news}
+:::
