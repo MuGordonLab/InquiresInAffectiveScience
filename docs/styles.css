@@ -1,7 +1,6 @@
 /* css styles */
 
-```{=html}
-<style>
+
 .people-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, 230px);
@@ -9,10 +8,22 @@
   margin-bottom: 1.5rem;
 }
 
+.people-grid > div,
+.people-grid figure,
+.people-grid p {
+  margin: 0 !important;
+  width: 230px !important;
+}
+
 .people-grid img {
   width: 230px !important;
   height: 230px !important;
   object-fit: cover;
+  display: block;
 }
-</style>
-```
+
+.people-grid figcaption {
+  margin-top: 0.5rem;
+  font-weight: 600;
+}
+
