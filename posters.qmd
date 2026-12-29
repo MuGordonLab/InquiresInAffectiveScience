@@ -1,0 +1,10 @@
+---
+title: "Posters"
+listing:
+  contents: posters.yml
+  type: grid
+  sort: "date desc"
+  categories: true
+  grid-columns: 3
+  page-size: 12
+---

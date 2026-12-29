@@ -8,6 +8,7 @@ website:
     left:
       - students.qmd
       - projects.qmd
+      - posters.qmd
       - about.qmd
 
 format:
