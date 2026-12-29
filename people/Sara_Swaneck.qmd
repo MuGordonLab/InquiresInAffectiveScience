@@ -1,7 +1,10 @@
 ---
-title: "Sara_Swaneck"
-format: html
+title: "Sara Swaneck, M.S."
+about:
+  template: trestles
+  image: img/test.jpg
 ---
+
 
 Here is a bio for mine: Sara Swaneck, M.S., is a doctoral candidate in Clinical Psychology at Marquette University. Her research interests include interoception, emotion regulation, and psychophysiology. Her dissertation examines emotional and physiological reactivity and recovery during interpersonal conflict. Sara is also passionate about forensic psychology, psychological assessment, and working with individuals with serious mental illness. Outside of graduate school, she enjoys traveling, staying active, and spending time with her fiancé and dog.
 
