@@ -5,7 +5,7 @@ format: html
 
 ## **Principal Investigator**
 
-::: {layout-ncol="3"}
+::: {.people-grid}
 [![Nakia Gordon, PhD](people/img/nakia_gordon.jpg)](people/Tierel_Hood.html){width=250 height=250 style="object-fit: cover;"} **Dr. Nakia Gordon**
 :::
 
@@ -13,7 +13,7 @@ format: html
 
 ### Current
 
-::: {layout-ncol="3"}
+::: {.people-grid}
 [![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html){width=250} **Tierel Hood-Nellum, BA**
 
 [![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html){width=250} **Sara Swaneck, MA**

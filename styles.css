@@ -1,1 +1,18 @@
 /* css styles */
+
+```{=html}
+<style>
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 230px);
+  gap: 24px;
+  margin-bottom: 1.5rem;
+}
+
+.people-grid img {
+  width: 230px !important;
+  height: 230px !important;
+  object-fit: cover;
+}
+</style>
+```
