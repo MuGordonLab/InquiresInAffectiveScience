@@ -12,13 +12,12 @@ format: html
 :::
 
 ::: picture-list
-[![Sara Swaneck, MA](people/img/)](people/Tierel_Hood.html) *Sara Swaneck, MA*
+[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Sara Swaneck, MA*
 :::
 
 ::: picture-list
-[![Joia L. Wesley, MA](people/img/)](people/Tierel_Hood.html) *Joia L. Wesley, MA*
+[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Joia L. Wesley, MA*
 :::
-
 
 ### Former
 
