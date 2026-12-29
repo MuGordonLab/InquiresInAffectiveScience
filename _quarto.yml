@@ -9,7 +9,7 @@ website:
       - students.qmd
       - projects.qmd
       - posters.qmd
-      - about.qmd
+      - recruitment.qmd
 
 format:
   html:
