@@ -14,11 +14,11 @@ format: html
 ### Current
 
 ::: {.people-grid}
-[![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html){width=250} **Tierel Hood-Nellum, BA**
+[![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, BA**
 
-[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html){width=250} **Sara Swaneck, MA**
+[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) **Sara Swaneck, MA**
 
-[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html){width=250} **Joia L. Wesley, MA**
+[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) **Joia L. Wesley, MA**
 :::
 
 ### Former
