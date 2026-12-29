@@ -5,15 +5,15 @@ format: html
 
 ## **Principal Investigator**
 
-::: {.people-grid}
-[![Nakia Gordon, PhD](people/img/nakia_gordon.jpg)](people/Tierel_Hood.html){width=250 height=250 style="object-fit: cover;"} **Dr. Nakia Gordon**
+::: people-grid
+[![Nakia Gordon, PhD](people/img/nakia_gordon.jpg)](people/Tierel_Hood.html){width="250" height="250" style="object-fit: cover;"} **Dr. Nakia Gordon**
 :::
 
 ## **Current and Former Graduate Students**
 
 ### Current
 
-::: {.people-grid}
+::: people-grid
 [![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, B.A.**
 
 [![Sara Swaneck, MA](people/img/test.jpg)](people/Sara_Swaneck.html) **Sara Swaneck, M.S.**
