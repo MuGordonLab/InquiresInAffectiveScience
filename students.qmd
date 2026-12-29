@@ -1,18 +1,24 @@
 ---
-title: "Students"
+title: "People"
 format: html
 ---
 
-## **Current and Former Graduate Students**
-
-### Current 
+## **Principal Investigator**
 
 ::: {layout-ncol="3"}
-[![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) *Tierel Hood-Nellum, BA*
+[![Nakia Gordon, PhD](people/img/test.jpg)](people/Tierel_Hood.html) **Dr. Nakia Gordon**
+:::
 
-[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Sara Swaneck, MA*
+## **Current and Former Graduate Students**
 
-[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) *Joia L. Wesley, MA*
+### Current
+
+::: {layout-ncol="3"}
+[![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, BA**
+
+[![Sara Swaneck, MA](people/img/test.jpg)](people/Tierel_Hood.html) **Sara Swaneck, MA**
+
+[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) **Joia L. Wesley, MA**
 :::
 
 ### Former
