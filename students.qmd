@@ -14,7 +14,7 @@ format: html
 ### Current
 
 ::: people-grid
-[![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, B.A.**
+[![Tierel Hood-Nellum, BA](people/img/Tierel_Hood.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, B.A.**
 
 [![Sara Swaneck, MA](people/img/Sara_Swaneck.jpg)](people/Sara_Swaneck.html) **Sara Swaneck, M.S.**
 
@@ -23,24 +23,24 @@ format: html
 
 ### Former
 
-- Keara J. Kangas, PhD
+[![Keara J. Kangas, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Keara J. Kangas, PhD.**
 
-- Sydney C. Timmer, PhD
+[![Sydney C. Timmer, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Sydney C. Timmer, PhD**
 
-- Samantha A. Chesney, PhD
+[![Samantha A. Chesney, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Samantha A. Chesney, PhD**
 
 ## **Undergraduate Students and Lab Manager**
 
 ### Lab Manager
 
-- Shane Silverman
+[![Shane Silverman](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Shane Silverman**
 
 ### Undergraduates
 
-- Dayanara Sanchez
+[![Dayanara Sanchez](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Dayanara Sanchez**
 
-- Emerson Wisemandle
+[![Emerson Wisemandle](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Emerson Wisemandle**
 
-- Erin Utley
+[![Erin Utley](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Erin Utley**
 
-- Rachel Cooper
+[![Rachel Cooper](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Rachel Cooper**
