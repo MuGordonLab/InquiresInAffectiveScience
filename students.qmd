@@ -16,9 +16,9 @@ format: html
 ::: people-grid
 [![Tierel Hood-Nellum, BA](people/img/test.jpg)](people/Tierel_Hood.html) **Tierel Hood-Nellum, B.A.**
 
-[![Sara Swaneck, MA](people/img/test.jpg)](people/Sara_Swaneck.html) **Sara Swaneck, M.S.**
+[![Sara Swaneck, MA](people/img/Sara_Swaneck.jpg)](people/Sara_Swaneck.html) **Sara Swaneck, M.S.**
 
-[![Joia L. Wesley, MA](people/img/test.jpg)](people/Tierel_Hood.html) **Joia L. Wesley, M.S.**
+[![Joia L. Wesley, MA](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Joia L. Wesley, M.S.**
 :::
 
 ### Former
