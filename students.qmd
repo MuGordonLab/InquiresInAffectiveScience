@@ -22,21 +22,21 @@ format: html
 :::
 
 ### Former
-
+::: people-grid
 [![Keara J. Kangas, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Keara J. Kangas, PhD.**
 
 [![Sydney C. Timmer, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Sydney C. Timmer, PhD**
 
 [![Samantha A. Chesney, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Samantha A. Chesney, PhD**
-
+:::
 ## **Undergraduate Students and Lab Manager**
 
 ### Lab Manager
-
+::: people-grid
 [![Shane Silverman](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Shane Silverman**
-
+:::
 ### Undergraduates
-
+::: people-grid
 [![Dayanara Sanchez](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Dayanara Sanchez**
 
 [![Emerson Wisemandle](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Emerson Wisemandle**
@@ -44,3 +44,4 @@ format: html
 [![Erin Utley](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Erin Utley**
 
 [![Rachel Cooper](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Rachel Cooper**
+:::
