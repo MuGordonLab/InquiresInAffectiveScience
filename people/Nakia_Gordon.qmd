@@ -1,0 +1,6 @@
+---
+title: "Nakia_Gordon"
+about:
+  template: trestles
+  image: img/Nakia_Gordon.jpg
+---

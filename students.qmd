@@ -22,6 +22,7 @@ format: html
 :::
 
 ### Former
+
 ::: people-grid
 [![Keara J. Kangas, PhD](people/img/default_profile.jpg)](people/Keara_Kangas.html) **Keara Kangas, PhD.**
 
@@ -29,13 +30,17 @@ format: html
 
 [![Samantha A. Chesney, PhD](people/img/default_profile.jpg)](people/Samantha_Chesney.html) **Samantha Chesney, PhD**
 :::
+
 ## **Undergraduate Students and Lab Manager**
 
 ### Lab Manager
+
 ::: people-grid
 [![Shane Silverman](people/img/default_profile.jpg)](people/Shane_Silverman.html) **Shane Silverman**
 :::
+
 ### Undergraduates
+
 ::: people-grid
 [![Dayanara Sanchez](people/img/default_profile.jpg)](people/Dayanara_Sanchez.html) **Dayanara Sanchez**
 
