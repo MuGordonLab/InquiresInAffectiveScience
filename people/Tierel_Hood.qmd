@@ -1,5 +1,5 @@
 ---
-title: "Tierel Hood-Nellum"
+title: "Tierel Hood-Nellum, B.A."
 about:
   template: trestles
   image: img/Tierel_Hood.jpg
