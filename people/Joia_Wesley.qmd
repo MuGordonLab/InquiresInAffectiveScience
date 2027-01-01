@@ -1,0 +1,6 @@
+---
+title: "Joia_Wesley"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

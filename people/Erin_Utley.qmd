@@ -1,0 +1,6 @@
+---
+title: "Erin_Utley"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

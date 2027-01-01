@@ -6,7 +6,7 @@ format: html
 ## **Principal Investigator**
 
 ::: people-grid
-[![Nakia Gordon, PhD](people/img/nakia_gordon.jpg)](people/Tierel_Hood.html){width="250" height="250" style="object-fit: cover;"} **Dr. Nakia Gordon**
+[![Nakia Gordon, PhD](people/img/nakia_gordon.jpg)](people/Tierel_Hood.html){width="250" height="250" style="object-fit: cover;"} **Nakia Gordon, PhD**
 :::
 
 ## **Current and Former Graduate Students**
@@ -18,30 +18,30 @@ format: html
 
 [![Sara Swaneck, MA](people/img/Sara_Swaneck.jpg)](people/Sara_Swaneck.html) **Sara Swaneck, M.S.**
 
-[![Joia L. Wesley, MA](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Joia L. Wesley, M.S.**
+[![Joia L. Wesley, MA](people/img/default_profile.jpg)](people/Joia_Wesley.html) **Joia Wesley, M.S.**
 :::
 
 ### Former
 ::: people-grid
-[![Keara J. Kangas, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Keara J. Kangas, PhD.**
+[![Keara J. Kangas, PhD](people/img/default_profile.jpg)](people/Keara_Kangas.html) **Keara Kangas, PhD.**
 
-[![Sydney C. Timmer, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Sydney C. Timmer, PhD**
+[![Sydney C. Timmer, PhD](people/img/default_profile.jpg)](people/Sydney_Timmer.html) **Sydney Timmer, PhD**
 
-[![Samantha A. Chesney, PhD](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Samantha A. Chesney, PhD**
+[![Samantha A. Chesney, PhD](people/img/default_profile.jpg)](people/Samantha_Chesney.html) **Samantha Chesney, PhD**
 :::
 ## **Undergraduate Students and Lab Manager**
 
 ### Lab Manager
 ::: people-grid
-[![Shane Silverman](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Shane Silverman**
+[![Shane Silverman](people/img/default_profile.jpg)](people/Shane_Silverman.html) **Shane Silverman**
 :::
 ### Undergraduates
 ::: people-grid
-[![Dayanara Sanchez](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Dayanara Sanchez**
+[![Dayanara Sanchez](people/img/default_profile.jpg)](people/Dayanara_Sanchez.html) **Dayanara Sanchez**
 
-[![Emerson Wisemandle](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Emerson Wisemandle**
+[![Emerson Wisemandle](people/img/default_profile.jpg)](people/Emerson_Wisemandle.html) **Emerson Wisemandle**
 
-[![Erin Utley](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Erin Utley**
+[![Erin Utley](people/img/default_profile.jpg)](people/Erin_Utley.html) **Erin Utley**
 
-[![Rachel Cooper](people/img/default_profile.jpg)](people/Tierel_Hood.html) **Rachel Cooper**
+[![Rachel Cooper](people/img/default_profile.jpg)](people/Rachel_Cooper.html) **Rachel Cooper**
 :::

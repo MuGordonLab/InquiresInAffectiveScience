@@ -1,0 +1,6 @@
+---
+title: "Dayanara_Sanchez"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

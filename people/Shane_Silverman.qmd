@@ -1,0 +1,6 @@
+---
+title: "Shane_Silverman"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

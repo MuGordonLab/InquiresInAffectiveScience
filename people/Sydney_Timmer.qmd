@@ -1,0 +1,6 @@
+---
+title: "Sydney_Timmer"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

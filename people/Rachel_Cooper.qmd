@@ -1,0 +1,6 @@
+---
+title: "Rachel_Cooper"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---

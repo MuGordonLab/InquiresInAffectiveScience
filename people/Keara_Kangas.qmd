@@ -1,0 +1,6 @@
+---
+title: "Keara_Kangas"
+about:
+  template: trestles
+  image: img/default_profile.jpg
+---
