@@ -6,7 +6,7 @@ format: html
 ## **Principal Investigator**
 
 ::: people-grid
-[![Nakia Gordon, PhD](people/img/Nakia_Gordon.jpg)](people/Tierel_Hood.html){width="250" height="250" style="object-fit: cover;"} **Nakia Gordon, PhD**
+[![Nakia Gordon, PhD](people/img/Nakia_Gordon.jpg)](people/Nakia_Gordon.html){width="250" height="250" style="object-fit: cover;"} **Nakia Gordon, PhD**
 :::
 
 ## **Current and Former Graduate Students**
