@@ -2,5 +2,5 @@
 title: "Nakia Gordon, PhD"
 about:
   template: trestles
-  image: img/Nakia_Gordon.jpg
+  image: img/nakia_Gordon.jpg
 ---
