@@ -3,6 +3,10 @@ title: "Tierel Hood-Nellum, B.A."
 about:
   template: trestles
   image: img/Tierel_Hood.jpg
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/tierel-hood-nellum-460b0a221/
 ---
 
 I have always been interested in the social sciences. As a kid I would do small and usually experimentally-crude projects to figure out how things functioned. In addition to my curiosity, I've always wanted to help those around me. Given this, it makes sense that I am currently pursuing a doctoral degree in clinical psychology. When I’m not doing projects, I’m playing chess, painting, programming, watching anime, writing for fun, or reading.
