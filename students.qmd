@@ -50,3 +50,6 @@ format: html
 
 [![Rachel Cooper](people/img/default_profile.jpg)](people/Rachel_Cooper.html) **Rachel Cooper**
 :::
+\
+\
+\
