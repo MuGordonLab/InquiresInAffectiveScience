@@ -1,5 +1,5 @@
 ---
-title: "Nakia_Gordon"
+title: "Nakia Gordon"
 about:
   template: trestles
   image: img/Nakia_Gordon.jpg

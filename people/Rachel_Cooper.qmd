@@ -1,5 +1,5 @@
 ---
-title: "Rachel_Cooper"
+title: "Rachel Cooper"
 about:
   template: trestles
   image: img/default_profile.jpg

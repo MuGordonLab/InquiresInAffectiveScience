@@ -1,5 +1,5 @@
 ---
-title: "Sydney_Timmer"
+title: "Sydney Timmer"
 about:
   template: trestles
   image: img/default_profile.jpg

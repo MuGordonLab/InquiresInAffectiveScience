@@ -1,5 +1,5 @@
 ---
-title: "Joia_Wesley"
+title: "Joia Wesley"
 about:
   template: trestles
   image: img/default_profile.jpg

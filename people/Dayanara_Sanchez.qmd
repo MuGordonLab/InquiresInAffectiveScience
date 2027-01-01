@@ -1,5 +1,5 @@
 ---
-title: "Dayanara_Sanchez"
+title: "Dayanara Sanchez"
 about:
   template: trestles
   image: img/default_profile.jpg

@@ -1,5 +1,5 @@
 ---
-title: "Keara_Kangas"
+title: "Keara Kangas"
 about:
   template: trestles
   image: img/default_profile.jpg

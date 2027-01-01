@@ -1,5 +1,5 @@
 ---
-title: "Erin_Utley"
+title: "Erin Utley"
 about:
   template: trestles
   image: img/default_profile.jpg
